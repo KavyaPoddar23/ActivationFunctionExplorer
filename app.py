@@ -44,7 +44,6 @@ def relu(x): return np.maximum(0, x)
 def relu_derivative(x): return np.where(x > 0, 1, 0)
 
 class NeuralNetwork:
-    # ... (Paste the full NeuralNetwork class from the Colab section here) ...
     def __init__(self, input_size, hidden_size, output_size, hidden_activation='sigmoid'):
         self.W1 = np.random.randn(input_size, hidden_size) * 0.1
         self.b1 = np.zeros((1, hidden_size))
